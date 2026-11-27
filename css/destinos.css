@@ -1,0 +1,175 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  color: #23332b;
+  background-color: #f3f6f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: 1rem clamp(1rem, 5vw, 4rem);
+  color: white;
+  background-color: #176b3a;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header > a,
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+header > a {
+  padding: 0.6rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}
+
+nav {
+  flex-basis: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a:hover,
+nav a:focus-visible,
+header > a:hover,
+header > a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem 1rem 0;
+  text-align: center;
+}
+
+main p {
+  margin: 0;
+  color: #52645a;
+  font-size: 1.1rem;
+}
+
+.destinos-grid {
+  display: grid;
+  grid-row-start: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.25rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e0e8e1;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 14px rgb(24 58 38 / 8%);
+}
+
+article h3 {
+  margin: 1rem 1rem 0.75rem;
+  color: #176b3a;
+}
+
+figure {
+  margin: 0;
+}
+
+article img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 0.5rem 1rem 0;
+  color: #64736a;
+  font-size: 0.9rem;
+}
+
+article p {
+  flex-grow: 1;
+  margin: 0;
+  padding: 1rem;
+  line-height: 1.6;
+}
+
+article > a {
+  align-self: flex-start;
+  margin: 0 1rem 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  color: white;
+  background-color: #176b3a;
+  text-decoration: none;
+}
+
+article > a:hover,
+article > a:focus-visible {
+  background-color: #104b29;
+}
+
+body > section:not(.destinos-grid) {
+  padding: 1.5rem 1rem;
+  background-color: #e5eee6;
+  text-align: center;
+}
+
+body > section:not(.destinos-grid) h2 {
+  margin: 0;
+}
+
+body > section:not(.destinos-grid) a {
+  color: #176b3a;
+}
+
+footer {
+  padding: 1rem;
+  color: white;
+  background-color: #23332b;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+}
