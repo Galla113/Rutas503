@@ -1,0 +1,110 @@
+/* All */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Groups */
+.main,
+.header {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu ul,
+.theader {
+    display: flex;
+}
+
+/* Individuals */
+body {
+    font-family: "Google Sans", sans-serif;
+}
+
+.centered {
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    background-color: #155e46;
+}
+
+.theader {
+    align-items: center;
+    height: 6rem;
+    padding: 0 5rem;
+}
+
+.theader h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.menu {
+    background-color: #104b39;
+    padding: 1rem;
+}
+
+.menu ul {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    font-weight: bold;
+}
+
+.menu a {
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #f4c542;
+}
+
+
+
+
+/* IMAGEN DE FONDO */
+.bheader {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../img/region-el-salvador.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.bheader h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.bheader p {
+    font-size: 20px;
+}
